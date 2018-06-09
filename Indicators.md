@@ -48,6 +48,11 @@ More info: https://www.investopedia.com/terms/p/ppo.asp<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/price_oscilator/po.xml
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/price_oscilator/po.png)
 
+# Smoothed Moving Average
+More info: https://mahifx.com/mfxtrade/indicators/smoothed-moving-average-smma<br>
+Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/smoothed_moving_average/exmachina-smma.xml
+![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/smoothed_moving_average/smma.png)
+
 # Stochastic
 More info: https://www.investopedia.com/terms/s/stochasticoscillator.asp<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/stochastic/stochastic.xml
