@@ -68,6 +68,11 @@ More info: https://www.tradingview.com/wiki/Moving_Average#Weighted_Moving_Avera
 Download: https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/weighted_moving_average/wma.xml
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/weighted_moving_average/wma.png)
 
+# Williams Alligator
+More info: https://www.forextraders.com/forex-education/forex-indicators/alligator-indicator-explained/<br>
+Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/williams_alligator/exmachina-alligator.xml
+![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/williams_alligator/alligator.png)
+
 # Williams % R
 More info: https://www.investopedia.com/terms/w/williamsr.asp<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/williams_r/williamsr.xml
