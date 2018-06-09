@@ -13,10 +13,15 @@ More info: https://www.tradingview.com/wiki/Awesome_Oscillator_(AO)<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/awesome_oscilator/ao.xml
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/awesome_oscilator/ao.png)
 
-# CHOP Indicator
+# Choppiness Indicator
 More info: https://www.tradingview.com/wiki/Choppiness_Index_(CHOP)<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/choppiness_index/chop.xml
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/choppiness_index/chop.png)
+
+# Commodity Channel Index
+More info: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:commodity_channel_index_cci<br>
+Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/commodity_channel_index/exmachina-cci.xml
+![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/commodity_channel_index/cci.png)
 
 # Double MA
 More info: https://www.investopedia.com/articles/trading/10/double-exponential-moving-average.asp<br>
