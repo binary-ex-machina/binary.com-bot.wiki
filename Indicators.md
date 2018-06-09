@@ -33,6 +33,11 @@ More Info: https://www.fidelity.com/learning-center/trading-investing/technical-
 Download: https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/hull_moving_average/hullma.xml
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/hull_moving_average/hullma.png)
 
+# Ichimoku Cloud
+More Info: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud<br>
+Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/ichimoku_cloud/exmachina-ichimoku.xml
+![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/ichimoku_cloud/ichimoku.png)
+
 # Price Oscilator
 More info: https://www.investopedia.com/terms/p/ppo.asp<br>
 Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/price_oscilator/po.xml
