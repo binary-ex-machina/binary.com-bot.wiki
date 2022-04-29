@@ -19,9 +19,9 @@ Download: https://github.com/binary-ex-machina/binary.com-bot/blob/master/indica
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/choppiness_index/chop.png)
 
 # Commodity Channel Index
-More info: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:commodity_channel_index_cci<br>
-Download Indicator: https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/commodity_channel_index/exmachina-cci-indicator.xml<br>
-Download Example: https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/commodity_channel_index/exmachina-cci-example.xml<br>
+More info [here](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:commodity_channel_index_cci)<br>
+Download Indicator [here](https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/commodity_channel_index/exmachina-cci-indicator.xml)<br>
+Download Example [here](https://raw.githubusercontent.com/binary-ex-machina/binary.com-bot/master/indicators/commodity_channel_index/exmachina-cci-example.xml)<br><br>
 ![](https://github.com/binary-ex-machina/binary.com-bot/blob/master/indicators/commodity_channel_index/cci.png)
 
 # Double MA
